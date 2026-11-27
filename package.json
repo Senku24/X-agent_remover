@@ -1,0 +1,13 @@
+{
+  "name": "x-follower-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9.0" },
+  "scripts": {
+    "preview": "node --env-file-if-exists=.env agent.mjs",
+    "apply": "node --env-file-if-exists=.env agent.mjs --apply",
+    "test": "node --test agent.test.mjs"
+  },
+  "dependencies": { "playwright": "^1.55.0" }
+}
